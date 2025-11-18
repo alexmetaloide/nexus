@@ -1,0 +1,5 @@
+{
+  "name": "Nexus Stream",
+  "description": "A remotely managed live streaming system using Firebase. Control a playlist in the 'Studio' and watch the broadcast in 'TV' mode.",
+  "requestFramePermissions": []
+}

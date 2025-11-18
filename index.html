@@ -1,0 +1,32 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nexus Stream</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+<script type="importmap">
+{
+  "imports": {
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "firebase/": "https://aistudiocdn.com/firebase@^12.6.0/",
+    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.554.0"
+  }
+}
+</script>
+</head>
+<body>
+    <div id="root"></div>
+    <!-- Firebase configuration and initial auth token will be injected here by the environment -->
+    <script>
+        // Default values for local development if not provided by the environment
+        var __firebase_config = __firebase_config || '{}';
+        var __app_id = __app_id || 'default-app-id';
+        var __initial_auth_token = __initial_auth_token || null;
+    </script>
+    <script type="module" src="/index.tsx"></script>
+</body>
+</html>
